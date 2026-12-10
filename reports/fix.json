@@ -1,0 +1,561 @@
+{
+  "site": "https://cutting.co.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/category/produk/bending/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/produk/bubut/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/produk/jasa/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/produk/laser-cutting/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/produk/mesin/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/aceh/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/bali/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/bangka-belitung/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/banten/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/bengkulu/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/dki-jakarta/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/gorontalo/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/jambi/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/jawa-barat/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/jawa-tengah/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/jawa-timur/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/kalimantan-barat/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/kalimantan-selatan/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/kalimantan-tengah/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/kalimantan-timur/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/kalimantan-utara/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/kepulauan-riau/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/lampung/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/maluku-utara/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/maluku/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/nusa-tenggara-barat/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/nusa-tenggara-timur/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/papua-barat/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/papua/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/riau/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/sulawesi-barat/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/sulawesi-selatan/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/sulawesi-tengah/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/sulawesi-tenggara/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/sulawesi-utara/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/sumatra-barat/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/sumatra-selatan/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/sumatra-utara/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/provinsi/yogyakarta/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cnc/mesin/automatic-feeding/ld1325-double-process/",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/cnc/mesin/automatic-feeding/ld1325-four-process/",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/cnc/mesin/automatic-feeding/ld1325-three-process/",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/cnc/mesin/wood-working/",
+      "score": 74,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 80,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/wp-content/uploads/wp-file-manager-pro/fm_backup/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-content/uploads/wpforms/cache/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
